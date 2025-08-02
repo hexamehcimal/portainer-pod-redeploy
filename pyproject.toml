@@ -1,0 +1,16 @@
+[project]
+name = "portainer-pod-redeploy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.13"
+dependencies = [
+    "requests>=2.32.4",
+]
+
+[project.scripts]
+portainer-pod-redeploy = "portainer_pod_redeploy:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
